@@ -1,0 +1,28 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.mat~
+
+# CUDA / compiler outputs
+*.obj
+*.o
+*.dll
+*.exe
+*.exp
+*.lib
+*.pdb
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and scratch files
+*.log
+*.tmp
